@@ -1,0 +1,216 @@
+/* Import Design System Tokens */
+@import './lib/styles/design-tokens.css';
+
+/* Legacy color tokens for backward compatibility */
+:root {
+	--color-bg-0: var(--color-bg-base);
+	--color-bg-1: var(--color-bg-subtle);
+	--color-bg-2: var(--color-bg-muted);
+	--color-text: var(--color-text-primary);
+	--color-text-light: var(--color-text-secondary);
+	--color-border: var(--color-border-default);
+	--color-theme-1: var(--color-primary);
+	--color-theme-2: var(--color-secondary);
+	
+	/* Typography shortcuts */
+	--font-body: var(--font-family-base);
+	--font-mono: var(--font-family-mono);
+	
+	/* Layout shortcuts */
+	--column-width: 42rem;
+	--column-margin-top: 4rem;
+}
+
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	font-family: var(--font-family-base);
+	color: var(--color-text-primary);
+	background-color: var(--color-bg-base);
+	background-attachment: fixed;
+	background-size: 100vw 100vh;
+	line-height: var(--line-height-normal);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0;
+	font-family: var(--font-family-heading);
+	font-weight: var(--font-weight-semibold);
+	line-height: var(--line-height-tight);
+	color: var(--color-text-primary);
+}
+
+h1 {
+	font-size: var(--font-size-4xl);
+	font-weight: var(--font-weight-bold);
+}
+
+h2 {
+	font-size: var(--font-size-3xl);
+}
+
+h3 {
+	font-size: var(--font-size-2xl);
+}
+
+h4 {
+	font-size: var(--font-size-xl);
+}
+
+h5 {
+	font-size: var(--font-size-lg);
+}
+
+h6 {
+	font-size: var(--font-size-base);
+}
+
+p {
+	margin: 0;
+	line-height: var(--line-height-normal);
+	font-weight: var(--font-weight-normal);
+}
+
+/* ============================================
+   LINKS
+   ============================================ */
+
+a {
+	color: var(--link-color);
+	text-decoration: none;
+	transition: var(--transition-colors);
+}
+
+a:hover {
+	color: var(--link-color-hover);
+	text-decoration: underline;
+}
+
+a:focus-visible {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 2px;
+	border-radius: var(--radius-sm);
+}
+
+/* ============================================
+   CODE BLOCKS
+   ============================================ */
+
+code {
+	font-family: var(--font-family-mono);
+	font-size: 0.9em;
+	background: var(--code-bg);
+	padding: 0.125rem 0.25rem;
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--code-border);
+}
+
+pre {
+	font-family: var(--font-family-mono);
+	font-size: var(--font-size-sm);
+	background: var(--code-bg);
+	border: 1px solid var(--code-border);
+	border-radius: var(--radius-md);
+	padding: var(--space-4);
+	overflow-x: auto;
+	color: var(--code-text);
+	line-height: var(--line-height-relaxed);
+	box-shadow: var(--shadow-sm);
+}
+
+pre code {
+	background: none;
+	border: none;
+	padding: 0;
+	font-size: inherit;
+}
+
+.text-column {
+	display: flex;
+	max-width: 48rem;
+	flex: 0.6;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 auto;
+}
+
+/* ============================================
+   FORM ELEMENTS
+   ============================================ */
+
+input,
+button,
+select,
+textarea {
+	font-size: inherit;
+	font-family: inherit;
+	color: inherit;
+}
+
+button {
+	cursor: pointer;
+	border: none;
+	background: none;
+	padding: 0;
+	font: inherit;
+}
+
+button:focus:not(:focus-visible) {
+	outline: none;
+}
+
+button:focus-visible {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 2px;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+	outline: 2px solid var(--color-primary);
+	outline-offset: 2px;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border-width: 0;
+}
+
+/* ============================================
+   RESPONSIVE TYPOGRAPHY
+   ============================================ */
+
+@media (min-width: 720px) {
+	h1 {
+		font-size: var(--font-size-5xl);
+	}
+	
+	h2 {
+		font-size: var(--font-size-4xl);
+	}
+}

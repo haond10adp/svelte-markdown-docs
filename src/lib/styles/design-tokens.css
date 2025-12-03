@@ -1,0 +1,321 @@
+/**
+ * DESIGN SYSTEM - ENGLISH DOCS
+ * 
+ * This file contains all customizable design tokens for the project.
+ * Modify these values to change colors, typography, spacing, and more.
+ * 
+ * Table of Contents:
+ * 1. Colors
+ * 2. Typography
+ * 3. Spacing & Layout
+ * 4. Borders & Shadows
+ * 5. Transitions
+ * 6. Component-specific tokens
+ */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&family=Roboto+Slab:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* ============================================
+     1. COLORS - CUSTOMIZE YOUR THEME HERE
+     ============================================ */
+  
+  /* Primary Theme Colors */
+  --color-primary: #10b981;        /* Main brand color (green) */
+  --color-primary-hover: #059669;  /* Darker variant for hover states */
+  --color-secondary: #14b8a6;      /* Secondary accent color (teal) */
+  --color-secondary-hover: #0d9488;
+  
+  /* Success/Action Colors */
+  --color-success: #10b981;        /* Green for success states */
+  --color-success-hover: #059669;
+  --color-info: #3b82f6;           /* Blue for informational elements */
+  --color-warning: #f59e0b;        /* Yellow/orange for warnings */
+  --color-error: #ef4444;          /* Red for errors */
+  
+  /* Light Mode - Background Colors */
+  --color-bg-base: #ffffff;        /* Main background */
+  --color-bg-subtle: #f8fafc;      /* Subtle background (cards, sidebars) */
+  --color-bg-muted: #f1f5f9;       /* More prominent background */
+  --color-bg-emphasis: #e2e8f0;    /* Emphasized background (hover states) */
+  
+  /* Light Mode - Text Colors */
+  --color-text-primary: #1a202c;   /* Main text color */
+  --color-text-secondary: #4a5568; /* Secondary text (less emphasis) */
+  --color-text-tertiary: #94a3b8;  /* Tertiary text (hints, labels) */
+  --color-text-inverse: #ffffff;   /* Text on dark backgrounds */
+  
+  /* Light Mode - Border Colors */
+  --color-border-default: #e2e8f0; /* Default borders */
+  --color-border-strong: #cbd5e1;  /* Stronger borders */
+  --color-border-subtle: #f1f5f9;  /* Subtle borders */
+  
+  /* Dark Mode - Background Colors */
+  --color-bg-base-dark: #0f172a;
+  --color-bg-subtle-dark: #1e293b;
+  --color-bg-muted-dark: #334155;
+  --color-bg-emphasis-dark: #475569;
+  
+  /* Dark Mode - Text Colors */
+  --color-text-primary-dark: #f1f5f9;
+  --color-text-secondary-dark: #cbd5e1;
+  --color-text-tertiary-dark: #94a3b8;
+  
+  /* Dark Mode - Border Colors */
+  --color-border-default-dark: #475569;
+  --color-border-strong-dark: #64748b;
+  --color-border-subtle-dark: #334155;
+  
+  /* Component-specific Colors (using semantic tokens) */
+  --sk-back-1: var(--color-bg-base);
+  --sk-back-2: var(--color-bg-subtle);
+  --sk-back-3: var(--color-bg-muted);
+  --sk-back-4: var(--color-border-default);
+  --sk-text-1: var(--color-text-primary);
+  --sk-text-2: var(--color-text-secondary);
+  --sk-text-3: var(--color-text-tertiary);
+  --sk-theme-1: var(--color-primary);
+  --sk-theme-2: rgba(255, 62, 0, 0.1); /* Primary with transparency */
+  
+  /* ============================================
+     2. TYPOGRAPHY - CUSTOMIZE FONTS HERE
+     ============================================ */
+  
+  /* Font Families */
+  --font-family-base: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-heading: 'Roboto Slab', Georgia, serif;
+  --font-family-content: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, 'SF Mono', Monaco, 
+                      Consolas, 'Liberation Mono', 'Courier New', monospace;
+  
+  /* Font Sizes - Base scale */
+  --font-size-xs: 0.75rem;      /* 12px */
+  --font-size-sm: 0.875rem;     /* 14px */
+  --font-size-base: 1.125rem;   /* 18px - SPACIOUS */
+  --font-size-lg: 1.125rem;     /* 18px */
+  --font-size-xl: 1.25rem;      /* 20px */
+  --font-size-2xl: 1.5rem;      /* 24px */
+  --font-size-3xl: 1.875rem;    /* 30px */
+  --font-size-4xl: 2.25rem;     /* 36px */
+  --font-size-5xl: 3rem;        /* 48px */
+  
+  /* Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* Letter Spacing */
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  
+  /* ============================================
+     3. SPACING & LAYOUT
+     ============================================ */
+  
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1.25rem;   /* 20px - SPACIOUS */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  
+  /* Layout Dimensions */
+  --layout-navbar-height: 60px;
+  --layout-sidebar-width: 40ch;
+  --layout-content-width: 130ch;
+  --layout-gap: 5em;           /* SPACIOUS */
+  --layout-max-width: 1800px;
+  
+  /* Content Widths */
+  --content-width-narrow: 600px;
+  --content-width-medium: 800px;
+  --content-width-wide: 1200px;
+  
+  /* ============================================
+     4. BORDERS & SHADOWS
+     ============================================ */
+  
+  /* Border Radius */
+  --radius-sm: 3px;
+  --radius-base: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  
+  /* Border Widths */
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 3px;
+  
+  /* Box Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-base: 0 2px 8px rgba(0, 0, 0, 0.07);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  
+  /* ============================================
+     5. TRANSITIONS
+     ============================================ */
+  
+  /* Transition Durations */
+  --duration-fast: 0.15s;
+  --duration-base: 0.2s;
+  --duration-slow: 0.3s;
+  
+  /* Transition Easings */
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Common Transitions */
+  --transition-colors: color var(--duration-base) var(--ease-in-out),
+                       background-color var(--duration-base) var(--ease-in-out),
+                       border-color var(--duration-base) var(--ease-in-out);
+  --transition-transform: transform var(--duration-base) var(--ease-in-out);
+  --transition-all: all var(--duration-base) var(--ease-in-out);
+  
+  /* ============================================
+     6. COMPONENT-SPECIFIC TOKENS
+     ============================================ */
+  
+  /* Navigation */
+  --nav-link-color: var(--color-text-secondary);
+  --nav-link-color-hover: var(--color-text-primary);
+  --nav-link-color-active: var(--color-primary);
+  
+  /* Buttons */
+  --button-primary-bg: var(--color-success);
+  --button-primary-bg-hover: var(--color-success-hover);
+  --button-primary-text: var(--color-text-inverse);
+  
+  /* Links */
+  --link-color: var(--color-secondary);
+  --link-color-hover: var(--color-primary);
+  
+  /* Code Blocks */
+  --code-bg: var(--color-bg-muted);
+  --code-text: var(--color-text-primary);
+  --code-border: var(--color-border-default);
+  
+  /* Search */
+  --search-bg: var(--color-bg-subtle);
+  --search-border: var(--color-border-default);
+  --search-border-focus: var(--color-primary);
+  
+  /* Sidebar */
+  --sidebar-bg: var(--color-bg-base);
+  --sidebar-item-bg-hover: var(--color-bg-subtle);
+  --sidebar-item-bg-active: var(--sk-theme-2);
+  --sidebar-item-text-active: var(--color-primary);
+  
+  /* Z-index Layers */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+/* ============================================
+   DARK MODE - AUTOMATIC SWITCHING
+   ============================================ */
+
+/* Manual Dark Mode (data-theme attribute) */
+:root[data-theme='dark'] {
+  --color-bg-base: var(--color-bg-base-dark);
+  --color-bg-subtle: var(--color-bg-subtle-dark);
+  --color-bg-muted: var(--color-bg-muted-dark);
+  --color-bg-emphasis: var(--color-bg-emphasis-dark);
+  
+  --color-text-primary: var(--color-text-primary-dark);
+  --color-text-secondary: var(--color-text-secondary-dark);
+  --color-text-tertiary: var(--color-text-tertiary-dark);
+  
+  --color-border-default: var(--color-border-default-dark);
+  --color-border-strong: var(--color-border-strong-dark);
+  --color-border-subtle: var(--color-border-subtle-dark);
+  
+  --sk-back-1: var(--color-bg-base-dark);
+  --sk-back-2: var(--color-bg-subtle-dark);
+  --sk-back-3: var(--color-bg-muted-dark);
+  --sk-back-4: var(--color-border-default-dark);
+  --sk-text-1: var(--color-text-primary-dark);
+  --sk-text-2: var(--color-text-secondary-dark);
+  --sk-text-3: var(--color-text-tertiary-dark);
+  
+  --code-bg: var(--color-bg-subtle-dark);
+  --shadow-base: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+}
+
+/* Force Light Mode (data-theme attribute) */
+:root[data-theme='light'] {
+  --color-bg-base: #ffffff;
+  --color-bg-subtle: #f8fafc;
+  --color-bg-muted: #f1f5f9;
+  --color-bg-emphasis: #e2e8f0;
+  
+  --color-text-primary: #1a202c;
+  --color-text-secondary: #4a5568;
+  --color-text-tertiary: #94a3b8;
+  
+  --color-border-default: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-border-subtle: #f1f5f9;
+  
+  --sk-back-1: #ffffff;
+  --sk-back-2: #f8fafc;
+  --sk-back-3: #f1f5f9;
+  --sk-back-4: #e2e8f0;
+  --sk-text-1: #1a202c;
+  --sk-text-2: #4a5568;
+  --sk-text-3: #94a3b8;
+}
+
+/* System Preference Dark Mode (fallback when data-theme is not set) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg-base: var(--color-bg-base-dark);
+    --color-bg-subtle: var(--color-bg-subtle-dark);
+    --color-bg-muted: var(--color-bg-muted-dark);
+    --color-bg-emphasis: var(--color-bg-emphasis-dark);
+    
+    --color-text-primary: var(--color-text-primary-dark);
+    --color-text-secondary: var(--color-text-secondary-dark);
+    --color-text-tertiary: var(--color-text-tertiary-dark);
+    
+    --color-border-default: var(--color-border-default-dark);
+    --color-border-strong: var(--color-border-strong-dark);
+    --color-border-subtle: var(--color-border-subtle-dark);
+    
+    --sk-back-1: var(--color-bg-base-dark);
+    --sk-back-2: var(--color-bg-subtle-dark);
+    --sk-back-3: var(--color-bg-muted-dark);
+    --sk-back-4: var(--color-border-default-dark);
+    --sk-text-1: var(--color-text-primary-dark);
+    --sk-text-2: var(--color-text-secondary-dark);
+    --sk-text-3: var(--color-text-tertiary-dark);
+    
+    --code-bg: var(--color-bg-subtle-dark);
+    --shadow-base: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  }
+}
