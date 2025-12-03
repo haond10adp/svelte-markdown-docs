@@ -7,7 +7,7 @@
 </script>
 
 <svelte:head>
-  <title>Error {statusCode} - English Docs</title>
+  <title>Error {statusCode} - My docs</title>
 </svelte:head>
 
 <div class="error-page">

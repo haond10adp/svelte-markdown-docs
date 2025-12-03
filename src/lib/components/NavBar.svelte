@@ -109,7 +109,7 @@
   <div class="nav-content">
     <div class="nav-left">
       <a href="/" class="nav-logo">
-        <span class="nav-logo-text">English Docs</span>
+        <span class="nav-logo-text">My docs</span>
       </a>
     </div>
 
